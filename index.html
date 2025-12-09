@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Lookup Grid</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="weather-app" role="region" aria-label="Weather Lookup Application">
+    <h2>Weather Lookup</h2>
+
+    <div class="search-section">
+      <label for="cityInput" class="visually-hidden">Enter city name</label>
+      <input type="text" id="cityInput" placeholder="Enter city name" aria-label="City name">
+      <button id="searchButton">Search</button>
+    </div>
+
+    <div id="loadingIndicator" class="hidden">Loading weather...</div>
+
+    <div id="errorMessage" class="error hidden" role="alert"></div>
+
+    <!-- Grid container for city cards -->
+    <div id="weatherGrid" class="grid-container hidden"></div>
+  </div>
+
+  <script type="module" src="weather.js"></script>
+</body>
+</html>
